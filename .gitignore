@@ -4,3 +4,5 @@ awscliv2.zip
 *.zip
 *.tar.gz
 EOF
+.terraform/
+awscliv2.zip
